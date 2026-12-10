@@ -1,0 +1,15 @@
+[general]
+name=MD_AutoBuilding
+qgisMinimumVersion=3.22
+description=Click 2 corners of one wall, the rest of the building outline is captured automatically with 90-degree corners.
+version=1.2.0
+author=modidev
+email=
+about=MD_AutoBuilding detects a building from the visible raster/imagery under your click and saves a 90-degree footprint into the active polygon layer. v1.1 recognises the whole roof (all sunlit/shaded facets) instead of one colour patch. The tool stays active for the next building. Shortcut: Ctrl+Alt+A.
+category=Digitizing
+icon=icon.svg
+experimental=True
+homepage=https://github.com/modidev-varkala/MD_AutoBuilding
+repository=https://github.com/modidev-varkala/MD_AutoBuilding
+tracker=https://github.com/modidev-varkala/MD_AutoBuilding/issues
+changelog=1.2.0 - Two-point wall start (exact direction) then auto capture. 1.1.0 - Whole-roof detection (colour-ratio model), automatic building angle, auto tolerance. 1.0.0 - Initial release

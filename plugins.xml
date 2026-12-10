@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugins>
+  <pyqgis_plugin name="MD_AutoBuilding" version="1.2.0">
+    <description><![CDATA[Click 2 corners of one wall, the rest of the building outline is captured automatically with 90-degree corners.]]></description>
+    <about><![CDATA[MD_AutoBuilding detects a building from the visible raster under your click and saves a 90-degree footprint into the active polygon layer. Shortcut: Ctrl+Alt+A.]]></about>
+    <version>1.2.0</version>
+    <qgis_minimum_version>3.22</qgis_minimum_version>
+    <homepage>https://github.com/modidev-varkala/MD_AutoBuilding</homepage>
+    <file_name>MD_AutoBuilding.zip</file_name>
+    <icon>icon.svg</icon>
+    <author_name>modidev</author_name>
+    <download_url>https://raw.githubusercontent.com/modidev-varkala/MD_AutoBuilding/main/MD_AutoBuilding.zip</download_url>
+    <uploaded_by>modidev</uploaded_by>
+    <create_date>2026-11-24T00:00:00</create_date>
+    <update_date>2026-12-10T00:00:00</update_date>
+    <experimental>True</experimental>
+    <deprecated>False</deprecated>
+    <tracker>https://github.com/modidev-varkala/MD_AutoBuilding/issues</tracker>
+    <repository>https://github.com/modidev-varkala/MD_AutoBuilding</repository>
+    <tags>digitizing,building,automatic,footprint,orthogonal</tags>
+    <category>Digitizing</category>
+  </pyqgis_plugin>
+</plugins>
